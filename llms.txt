@@ -8,6 +8,8 @@ Helion richtet sich an B2B-Dienstleister in IT, Cyber, SAP/ERP, Industrie-Engine
 
 - [Helion (Deutsch)](https://maddy.support/helion.html): Ablauf, Leistungsumfang, Festpreis, häufige Fragen und unverbindliche Anfrage
 - [Helion (English)](https://maddy.support/en/helion.html): Helion is for B2B service firms in IT, cyber, SAP/ERP, industrial engineering and specialist process consulting: 5–40 people in the DACH region, with a delivery track record.
+- [Helion-Beispiel (Deutsch, fiktiv)](https://maddy.support/helion-beispiel.html): fiktives Beispielergebnis (Managed SOC). Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.
+- [Helion example (English, fictional)](https://maddy.support/en/helion-beispiel.html): fictional work sample (managed SOC). The provider, customer, service commitments and figures in the sample document are fictional.
 
 ## Eckdaten (Wortlaut der Seite)
 
