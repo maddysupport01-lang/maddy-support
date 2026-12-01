@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arbeitsprobe von Helion 72: ein fiktives Managed-SOC-Angebot. Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.">
+  <meta name="theme-color" content="#050d18">
+  <link rel="canonical" href="https://maddy.support/helion-beispiel.html">
+  <link rel="alternate" hreflang="de" href="https://maddy.support/helion-beispiel.html">
+  <link rel="alternate" hreflang="en" href="https://maddy.support/en/helion-beispiel.html">
+  <link rel="alternate" hreflang="x-default" href="https://maddy.support/helion-beispiel.html">
+  <meta property="og:title" content="Fiktives Beispiel: Festpreisangebot Managed SOC · Helion">
+  <meta property="og:description" content="Arbeitsprobe von Helion 72: ein fiktives Managed-SOC-Angebot. Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.">
+  <meta property="og:url" content="https://maddy.support/helion-beispiel.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_CH">
+  <title>Fiktives Beispiel: Festpreisangebot Managed SOC · Helion</title>
+  <link rel="stylesheet" href="/fonts.css">
+  <style>
+    :root{
+      --navy:#050d18;
+      --gold:#d4b87a;
+      --gold-bright:#ecd49a;
+      --cream:#f5f0e6;
+      --text:#dce2e9;
+      --muted:#9aa5b2;
+      --line:rgba(212,184,122,.28);
+      --soft:rgba(255,255,255,.055);
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:"Libre Baskerville",Georgia,serif;
+      color:var(--text);
+      background:
+        radial-gradient(ellipse 80% 50% at 85% 15%, rgba(48,95,150,.18), transparent 50%),
+        radial-gradient(ellipse 60% 40% at 10% 85%, rgba(20,50,90,.12), transparent 48%),
+        linear-gradient(165deg,#07111e 0%,#050d18 50%,#030810 100%);
+      min-height:100vh;
+    }
+    a{color:inherit;text-decoration:none}
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible{
+      outline:2px solid var(--gold-bright);
+      outline-offset:3px;
+    }
+    .wrap{width:min(1120px,92%);margin:0 auto}
+    nav{padding:30px 0 0}
+    .nav-inner{
+      display:flex;justify-content:space-between;align-items:center;
+      padding-bottom:24px;border-bottom:1px solid var(--line);
+      position:relative;
+    }
+    .brand{
+      font-family:"Bodoni Moda",Georgia,serif;
+      font-size:1.55rem;font-weight:600;color:var(--cream);
+      padding:8px 0;
+    }
+    .brand span{color:var(--gold-bright);font-weight:500}
+    .nav-links{display:flex;gap:28px}
+    .nav-links a{
+      font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+      color:var(--gold-bright);padding:10px 4px;
+    }
+    .nav-toggle{
+      display:none;
+      width:48px;height:48px;
+      border:1px solid var(--line);
+      background:transparent;
+      cursor:pointer;
+      padding:14px 12px;
+      flex-direction:column;
+      justify-content:space-between;
+    }
+    .nav-toggle span{display:block;height:1px;background:var(--gold-bright);width:100%}
+    header{padding:64px 0 72px;text-align:center}
+    .crystal-wrap{
+      width:220px;height:280px;margin:0 auto 36px;
+      perspective:900px;
+    }
+    .crystal-img{
+      width:100%;height:100%;object-fit:contain;
+      filter:drop-shadow(0 0 40px rgba(70,130,200,.25));
+    }
+    .eyebrow{
+      font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+      color:var(--gold-bright);font-weight:700;
+    }
+    h1,h2{
+      font-family:"Bodoni Moda",Georgia,serif;
+      color:var(--cream);font-weight:500;line-height:1.08;
+    }
+    h1{
+      font-size:clamp(2.4rem,5.5vw,4.2rem);
+      margin:16px auto 18px;max-width:820px;
+    }
+    h1 em{color:var(--gold-bright);font-style:normal}
+    .sub{max-width:580px;margin:0 auto 22px;line-height:1.75;color:#cdd4dc}
+    .price-line{color:var(--gold-bright);font-size:.92rem;margin-bottom:8px}
+    .price-sub{color:var(--muted);font-size:.82rem;margin-bottom:28px}
+    .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .cta-aside{
+      margin:18px auto 0;max-width:480px;
+      color:var(--muted);font-size:.82rem;line-height:1.65;
+    }
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;
+      border:1px solid var(--gold);padding:14px 24px;
+      font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+      color:var(--cream);min-height:48px;background:transparent;cursor:pointer;
+      font-family:"Libre Baskerville",Georgia,serif;
+    }
+    .btn-primary{background:rgba(212,184,122,.08)}
+    .btn:hover{background:rgba(212,184,122,.10)}
+    section{padding:76px 0;border-top:1px solid rgba(255,255,255,.035)}
+    h2{
+      font-size:clamp(2rem,4vw,3.2rem);
+      text-align:center;margin-bottom:14px;line-height:1.15;
+    }
+    .lead{text-align:center;max-width:620px;margin:0 auto 40px;color:#cbd3dc;line-height:1.7}
+    .section-label{
+      text-align:center;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;
+      color:var(--gold-bright);font-weight:700;
+    }
+    .work-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:16px;
+      margin-top:28px;
+    }
+    .work-grid > div{
+      border:1px solid var(--line);
+      background:var(--soft);
+      padding:26px;
+    }
+    .work-grid b{
+      font-family:"Bodoni Moda",Georgia,serif;
+      color:var(--gold-bright);
+      font-size:1.2rem;
+      font-weight:500;
+    }
+    .work-grid p{margin-top:10px;line-height:1.65;color:#d4d9df}
+    .list{max-width:720px;margin:0 auto;color:#d4d9df;line-height:1.75}
+    .list li{margin:10px 0 10px 1.1rem}
+    .not-for{max-width:720px;margin:0 auto;color:#d4d9df;line-height:1.75}
+    .price-box{
+      max-width:520px;margin:0 auto;border:1px solid rgba(236,212,154,.8);
+      background:rgba(212,184,122,.08);padding:40px 34px;text-align:center;
+      box-shadow:0 0 30px rgba(212,184,122,.10);
+    }
+    .price{
+      font-family:"Bodoni Moda",Georgia,serif;
+      font-size:2.6rem;color:var(--gold-bright);font-weight:500;
+    }
+    .per{display:block;font-size:.78rem;color:var(--muted);margin-top:.35rem}
+    .price-note{font-size:.82rem;color:#d4d9df;line-height:1.7;margin:18px 0 0}
+    .faq{max-width:720px;margin:28px auto 0}
+    .faq details{
+      border-bottom:1px solid var(--line);
+      padding:16px 0;
+    }
+    .faq summary{
+      cursor:pointer;
+      color:var(--gold-bright);
+      font-family:"Bodoni Moda",Georgia,serif;
+      font-size:1.15rem;
+      list-style:none;
+      min-height:44px;
+    }
+    .faq summary::-webkit-details-marker{display:none}
+    .faq details p{margin-top:10px;color:#cdd4dc;line-height:1.7}
+    .form-section{max-width:640px;margin:0 auto}
+    .form-hint{font-size:.85rem;color:var(--muted);margin-bottom:28px;line-height:1.7;text-align:center}
+    .form-legend{font-size:.78rem;color:var(--muted);margin:0 0 18px;line-height:1.6}
+    .form-micro{font-size:.82rem;color:var(--muted);margin:12px 0 0;text-align:center;line-height:1.6}
+    .form-group{margin-bottom:20px}
+    .form-group label{
+      display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+      color:var(--gold-bright);margin-bottom:8px
+    }
+    .form-group .hint{
+      display:block;font-size:.78rem;letter-spacing:0;text-transform:none;
+      color:var(--muted);margin:6px 0 0;font-weight:400;line-height:1.5;
+    }
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .form-group input:not([type="checkbox"]),
+    .form-group select,
+    .form-group textarea{
+      width:100%;
+      background:rgba(255,255,255,.04);
+      border:1px solid var(--line);
+      color:var(--cream);
+      padding:14px 16px;
+      font-family:"Libre Baskerville",Georgia,serif;
+      font-size:.95rem;
+      min-height:48px;
+      border-radius:0;outline:none;
+    }
+    .form-group textarea{min-height:100px;resize:vertical}
+    .form-group select{
+      appearance:none;
+      background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23d4b87a' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");
+      background-repeat:no-repeat;background-position:right 16px center;padding-right:40px;
+    }
+    .form-group select option{background:#0a1828;color:var(--cream)}
+    .checks{
+      display:flex;flex-direction:column;gap:10px;
+      margin-top:4px;color:#d4d9df;font-size:.88rem;line-height:1.5;
+    }
+    .checks label{
+      display:flex;align-items:flex-start;gap:12px;
+      font-size:.88rem;letter-spacing:0;text-transform:none;
+      color:#d4d9df;margin:0;cursor:pointer;
+    }
+    .checks input[type="checkbox"],
+    .checkbox-group input[type="checkbox"]{
+      width:18px;height:18px;min-height:0;margin:2px 0 0;
+      flex:0 0 18px;accent-color:var(--gold);
+    }
+    .checks input[type="checkbox"]:disabled + span{color:var(--muted)}
+    .checkbox-group{
+      display:flex!important;align-items:flex-start;gap:10px;margin:20px 0;
+      color:#d4d9df!important;font-size:.88rem!important;line-height:1.6;
+      letter-spacing:0!important;text-transform:none!important;cursor:pointer;
+    }
+    .email-alternative{color:var(--muted);font-size:.82rem;line-height:1.6;text-align:center;margin-top:10px}
+    .email-alternative a{color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px}
+    .copy-email{border:0;background:transparent;color:var(--gold-bright);font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer;margin-left:6px}
+    .copy-status{white-space:nowrap}
+    footer{padding:42px 0 55px;border-top:1px solid var(--line);text-align:center;color:var(--muted);line-height:1.75}
+    footer .brand{display:block;margin-bottom:6px}
+    footer a{color:var(--cream)}
+    .sticky-cta{display:none}
+    @media(min-width:861px) and (max-height:850px){
+      nav{padding-top:18px}
+      .nav-inner{padding-bottom:14px}
+      header{padding:22px 0 48px}
+      .crystal-wrap{width:120px;height:154px;margin-bottom:10px}
+      h1{font-size:clamp(2.4rem,4.3vw,3.35rem);margin:10px auto 12px;max-width:760px}
+      .sub{line-height:1.55;margin-bottom:12px}
+      .price-line{margin-bottom:4px}
+      .price-sub{margin-bottom:16px}
+      .cta-aside{margin-top:12px}
+    }
+    @media(max-width:860px){
+      html,body{overflow-x:clip}
+      .nav-toggle{display:flex}
+      .nav-links{
+        display:none;
+        position:absolute;
+        left:0;right:0;
+        top:88px;
+        flex-direction:column;
+        gap:0;
+        background:#050d18;
+        border-bottom:1px solid var(--line);
+        padding:8px 4%;
+        z-index:40;
+      }
+      .nav-links.is-open{display:flex}
+      .nav-links a{
+        display:block;
+        padding:16px 8px;
+        min-height:48px;
+        border-bottom:1px solid rgba(255,255,255,.06);
+      }
+      .work-grid{grid-template-columns:minmax(0,1fr)}
+      .form-row{grid-template-columns:minmax(0,1fr)}
+      .wrap,
+      .work-grid > div,
+      .form-section,
+      .form-lite,
+      .form-group,
+      .checks,
+      .checkbox-group{
+        min-width:0;
+      }
+      .form-group input:not([type="checkbox"]),
+      .form-group select,
+      .form-group textarea{
+        max-width:100%;
+      }
+      .sticky-cta{
+        display:flex;
+        position:fixed;
+        left:0;right:0;bottom:0;
+        width:100%;
+        max-width:100vw;
+        min-width:0;
+        z-index:50;
+        align-items:center;
+        justify-content:space-between;
+        gap:12px;
+        padding:12px 4% calc(12px + env(safe-area-inset-bottom));
+        background:#050d18;
+        border-top:1px solid var(--line);
+      }
+      .sticky-cta span{
+        min-width:0;
+        font-size:.72rem;color:#d4d9df;line-height:1.35;max-width:42%;
+        overflow-wrap:anywhere;
+      }
+      .sticky-cta a{
+        min-width:0;
+        flex-shrink:0;
+        border:1px solid var(--gold);
+        background:rgba(212,184,122,.12);
+        color:#f5f0e6;
+        padding:10px 12px;
+        font-size:.62rem;
+        letter-spacing:.06em;
+        text-transform:uppercase;
+        min-height:44px;
+        max-width:55%;
+        text-align:center;
+        line-height:1.25;
+        display:inline-flex;
+        align-items:center;
+        justify-content:center;
+      }
+      body{padding-bottom:96px}
+    }
+    @media(max-width:700px){
+      .hero-actions{flex-direction:column;align-items:stretch}
+      .btn{width:100%}
+      .crystal-wrap{width:170px;height:220px}
+    }
+
+    /* Arbeitsprobe (Entwurf, nicht live) */
+    .muster-banner{
+      border:1px solid var(--gold);
+      background:rgba(212,184,122,.10);
+      color:var(--gold-bright);
+      text-align:center;
+      padding:14px 18px;
+      margin:0 auto 28px;
+      max-width:720px;
+      font-size:.95rem;
+      line-height:1.65;
+    }
+    .muster-banner strong{display:block;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;margin-bottom:6px}
+    header.sample-hero{padding:48px 0 36px}
+    .sample{max-width:820px;margin:0 auto}
+    .sample h2{text-align:left;font-size:clamp(1.4rem,2.4vw,1.9rem);margin:28px 0 12px}
+    .sample h3{font-family:"Bodoni Moda",Georgia,serif;color:var(--cream);font-weight:500;font-size:1.2rem;margin:22px 0 10px}
+    .sample p,.sample li{line-height:1.7;color:#d4d9df}
+    .sample p{margin:10px 0}
+    .sample ul,.sample ol{margin:8px 0 12px 1.2rem}
+    .sample li{margin:6px 0}
+    table.sample-table{border-collapse:collapse;width:100%;margin:12px 0 20px;font-size:.92rem}
+    table.sample-table th,table.sample-table td{
+      border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:left;color:#dce2e9
+    }
+    table.sample-table th{background:rgba(212,184,122,.10);color:var(--gold-bright);font-weight:500}
+    table.sample-table td.num,table.sample-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+    table.sample-table .rowhead{color:var(--gold-bright);width:22%}
+    .trenner{
+      text-align:center;color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
+      border-top:1px dashed var(--line);padding-top:22px;margin:36px 0 16px
+    }
+    .doc-box{border:1px solid var(--line);background:var(--soft);padding:28px 26px;margin:8px 0 36px}
+    .lang{display:flex;align-items:baseline;gap:7px;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:8px 0;white-space:nowrap}
+    .lang .is-on{color:var(--gold-bright)}
+    .lang a{color:var(--muted)}
+    .lang a:hover{color:var(--cream)}
+    .nav-end{display:flex;align-items:center;gap:18px}
+    a.intext{color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px}
+    .skip{position:absolute;left:-999px;top:0}
+    .skip:focus{left:16px;top:16px;z-index:80;background:#050d18;color:var(--gold-bright);padding:8px 12px;border:1px solid var(--gold)}
+
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Fiktives Beispiel: Festpreisangebot Managed SOC · Helion",
+    "url": "https://maddy.support/helion-beispiel.html",
+    "inLanguage": "de",
+    "description": "Arbeitsprobe von Helion 72: ein fiktives Managed-SOC-Angebot. Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.",
+    "isPartOf": {"@type": "WebSite", "url": "https://maddy.support/"},
+    "about": "Fiktives Managed-SOC-Angebot. Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#inhalt">Zum Inhalt</a>
+  <nav>
+    <div class="wrap nav-inner">
+      <a href="/helion.html" class="brand">Maddy.support <span>· Helion</span></a>
+      <div class="nav-end">
+        <div class="lang" aria-label="Sprache"><span class="is-on" aria-current="true">DE</span><span class="lang-dot" aria-hidden="true">·</span><a href="/en/helion-beispiel.html" hreflang="en" lang="en">EN</a></div>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="nav-links" id="navLinks">
+          <a href="/">Startseite</a>
+          <a href="/community.html">Community</a>
+          <a href="/business.html">Business</a>
+          <a href="/helion.html">Helion</a>
+          <a href="/helion-beispiel.html" aria-current="page">Beispiel</a>
+          <a href="/clash-akte.html">Clash-Akte</a>
+          <a href="/dossier.html">Dossier</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <header class="sample-hero">
+    <div class="wrap">
+      <div class="muster-banner">
+        <strong>Muster · fiktives Managed-SOC-Angebot.</strong>
+        Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.
+      </div>
+      <p class="eyebrow">Arbeitsprobe · Helion 72</p>
+      <h1>Ihr Angebot – kann der Einkauf allein Ja sagen?</h1>
+      <p class="sub">Ich zeige an einem fiktiven Beispiel, wie ein Festpreisangebot aussehen kann, das ich mit Helion 72 ausarbeite. Das Thema ist ein Managed SOC.</p>
+    </div>
+  </header>
+<main id="inhalt">
+  <section>
+    <div class="wrap sample">
+      <div class="section-label">Was Sie als Anbieter davon haben</div>
+      <h2>Was der Einkauf auf einen Blick sieht.</h2>
+      <p class="lead">Die Vorlage zeigt Leistung, Abgrenzung, Preis und Laufzeit. Sie hält offene Punkte und Zuständigkeiten fest und enthält ein Feld für den Entscheid.</p>
+      <p><strong>Vorher / Nachher</strong> – gekürzte, fiktive Formulierungen.</p>
+      <table class="sample-table">
+        <thead>
+          <tr><th></th><th>Vorher: technisches Angebot</th><th>Nachher: einkaufsfertig</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="rowhead">Leistung</td><td>«SIEM/XDR-basiertes MDR mit 24/7-SOC und M365-Connector»</td><td>«Ihre IT wird rund um die Uhr überwacht. Bei einem bestätigten ernsten Vorfall informieren wir Ihre Kontaktpersonen innert 30 Minuten.»</td></tr>
+          <tr><td class="rowhead">Preis</td><td>«CHF 12/Endpoint/Mt. zzgl. Base Fee und Onboarding»</td><td>Rechenweg mit Total Jahr 1, Jahr 2 und Gesamtvolumen</td></tr>
+          <tr><td class="rowhead">Abgrenzung und Risiken</td><td>nicht beschrieben</td><td>Liste «nicht enthalten» und Annahmen mit Zuständigkeit</td></tr>
+          <tr><td class="rowhead">Entscheid</td><td>Fachbereich muss dem Einkauf alles erklären</td><td>Ja-oder-Nein-Vorlage mit Bedingungen und Visumfeld</td></tr>
+        </tbody>
+      </table>
+      <p class="trenner">Ab hier: das Ergebnis, wie es Ihr Kunde erhält (Muster)</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap sample">
+      <div class="doc-box">
+        <div class="muster-banner">
+          <strong>Muster · fiktives Managed-SOC-Angebot.</strong>
+          Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.
+        </div>
+        <p class="eyebrow">Entscheidungsvorlage für den Einkauf</p>
+        <h2>Managed SOC «Basis KMU» – Angebot Nr. MUSTER-2026-017</h2>
+        <table class="sample-table">
+          <tbody>
+            <tr><td class="rowhead">Anbieter / Kunde</td><td>Beispiel Cyber AG (fiktiv) / Muster Logistik GmbH (fiktiv), ca. 120 Arbeitsplätze, 2 Standorte</td></tr>
+            <tr><td class="rowhead">Was Sie kaufen</td><td>Rund-um-die-Uhr-Überwachung Ihrer IT auf Angriffe, mit Alarmierung und Erstreaktion</td></tr>
+            <tr><td class="rowhead">Kosten</td><td>Jahr 1: CHF 38’480 · im 2. Vertragsjahr: CHF 31’680 pro Jahr (exkl. MWST)</td></tr>
+            <tr><td class="rowhead">Laufzeit / Start</td><td>24 Monate ab Vollbetrieb</td></tr>
+            <tr><td class="rowhead">Entscheid nötig bis</td><td>Ablauf der Angebotsgültigkeit (30 Tage)</td></tr>
+          </tbody>
+        </table>
+        <h3>1. Nutzen für Sie</h3>
+        <ul>
+          <li>Das SOC überwacht Ihre IT auch nachts und am Wochenende auf Anzeichen von Angriffen.</li>
+          <li>Bei einem bestätigten ernsten Vorfall informieren wir Ihre Kontaktpersonen innert 30 Minuten.</li>
+          <li><strong>Monatlicher Nachweis</strong> für Kunden-Audits und Cyber-Versicherung – bei festen, planbaren Kosten.</li>
+        </ul>
+        <h3>2. Leistung – was enthalten ist</h3>
+        <ol>
+          <li><strong>Einrichtung (einmalig):</strong> Anbindung von bis zu 120 Endgeräten, 10 Servern und Microsoft 365; Abstimmung der Alarmregeln mit Ihrer IT.</li>
+          <li><strong>Überwachung 24/7:</strong> Ein Analystenteam des Anbieters prüft Warnmeldungen an 365 Tagen.</li>
+          <li><strong>Alarmierung:</strong> Bei bestätigtem ernstem Vorfall telefonische Meldung an Ihre Kontaktpersonen innert 30 Minuten (vertraglich zugesichert).</li>
+          <li><strong>Erstreaktion aus der Ferne:</strong> Gerät vom Netz isolieren, kompromittiertes Konto sperren – nach vorab vereinbarten Regeln.</li>
+          <li><strong>Bericht:</strong> monatlich 2 Seiten in verständlicher Sprache, plus ein Gespräch pro Quartal.</li>
+        </ol>
+        <h3>3. Abgrenzung – was nicht enthalten ist</h3>
+        <ul>
+          <li>Behebung und Wiederherstellung nach einem Vorfall – nach Aufwand, CHF 210 pro Stunde.</li>
+          <li>Forensische Untersuchung und Gutachten für Versicherung oder Behörden.</li>
+          <li>Lizenzen (Microsoft 365, Virenschutz) und Schulung der Mitarbeitenden.</li>
+          <li>Betriebstechnik in Lager und Fahrzeugen (z. B. Scanner, Steuerungen).</li>
+          <li>Geräte über 120 / Server über 10 – siehe Mehrmengen.</li>
+        </ul>
+        <h3>4. Fiktive SOC-Kalkulation</h3>
+        <table class="sample-table">
+          <thead>
+            <tr><th>Position</th><th>Berechnung</th><th class="num">CHF (exkl. MWST)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Einrichtung (einmalig)</td><td>8 Personentage × CHF 850</td><td class="num">6’800</td></tr>
+            <tr><td>Grundpauschale Überwachung</td><td>pro Monat, fix</td><td class="num">1’200</td></tr>
+            <tr><td>Endgeräte (Server bis 10 inklusive)</td><td>120 × CHF 12 pro Monat</td><td class="num">1’440</td></tr>
+            <tr><td><strong>Total pro Monat</strong></td><td>1’200 + 1’440</td><td class="num"><strong>2’640</strong></td></tr>
+            <tr><td><strong>Total Jahr 1</strong></td><td>6’800 + 12 × 2’640</td><td class="num"><strong>38’480</strong></td></tr>
+            <tr><td><strong>Total im 2. Vertragsjahr</strong></td><td>12 × 2’640</td><td class="num"><strong>31’680</strong></td></tr>
+            <tr><td><strong>Gesamtvolumen 24 Monate</strong></td><td>38’480 + 31’680</td><td class="num"><strong>70’160</strong></td></tr>
+          </tbody>
+        </table>
+        <p>Mehrmengen: Gerät CHF 12, Server CHF 25 pro Monat, quartalsweise nach Bestand. Preisanpassung frühestens nach 24 Monaten, max. gemäss Landesindex der Konsumentenpreise. Zahlung: Einrichtung nach Abnahme, Pauschale quartalsweise im Voraus, 30 Tage netto.</p>
+        <h3>5. Laufzeit und Start</h3>
+        <table class="sample-table">
+          <thead>
+            <tr><th>Woche 0</th><th>Woche 1–4</th><th>Ende Woche 4</th><th>ab Woche 5</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Unterschrift, Kontaktpersonen benannt</td><td>Einrichtung, Testalarm</td><td>Schriftliche Abnahme durch Ihre IT</td><td>Vollbetrieb 24/7</td></tr>
+          </tbody>
+        </table>
+        <p>Mindestlaufzeit 24 Monate ab Vollbetrieb; Kündigung 3 Monate vor Ablauf, danach jährlich verlängerbar. Bei Vertragsende Löschung bzw. Rückgabe Ihrer Daten innert 30 Tagen, schriftlich bestätigt.</p>
+        <h3>6. Risiken und Annahmen</h3>
+        <table class="sample-table">
+          <thead>
+            <tr><th>Annahme / Risiko</th><th>Folge, falls nicht erfüllt</th><th>Trägt</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Ihre IT leistet bei der Einrichtung ca. 3 Tage Mitarbeit.</td><td>Start verschiebt sich.</td><td>Kunde</td></tr>
+            <tr><td>Alle Geräte laufen mit unterstütztem Betriebssystem.</td><td>Ältere Geräte nicht anbindbar; Liste vor Start.</td><td>Kunde</td></tr>
+            <tr><td>Kontaktpersonen sind 24/7 erreichbar.</td><td>Erstreaktion nur nach Regelwerk.</td><td>Kunde</td></tr>
+            <tr><td>Überwachung erkennt nicht jeden Angriff.</td><td>Restrisiko; ersetzt weder Backup noch Schulung.</td><td>Beide</td></tr>
+            <tr><td>Datenhaltung in der Schweiz bzw. EU.</td><td>Vor Unterschrift schriftlich bestätigen (offener Punkt 1).</td><td>Anbieter</td></tr>
+          </tbody>
+        </table>
+        <h3>7. Entscheidungsvorlage</h3>
+        <p><strong>Antrag:</strong> Auftrag «Managed SOC Basis KMU» an die Beispiel Cyber AG (fiktiv) gemäss Angebot MUSTER-2026-017 – 24 Monate, Gesamtvolumen CHF 70’160 exkl. MWST.</p>
+        <table class="sample-table">
+          <thead>
+            <tr><th></th><th>Ja – Auftrag erteilen</th><th>Nein – nicht beauftragen</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="rowhead">Was passiert</td><td>Vertrag unterzeichnen; Vollbetrieb ab Woche 5.</td><td>Keine Überwachung ausserhalb der Bürozeiten; Thema zurückgestellt oder neu ausgeschrieben.</td></tr>
+            <tr><td class="rowhead">Kosten</td><td>CHF 38’480 im Jahr 1, CHF 31’680 im 2. Vertragsjahr</td><td>Keine direkten Kosten</td></tr>
+            <tr><td class="rowhead">Bedingung</td><td>Offene Punkte 1–3 vor Unterschrift schriftlich geklärt.</td><td>–</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Entscheid:</strong> ☐ Ja &nbsp; ☐ Ja, mit Bedingungen: ………………………………… &nbsp; ☐ Nein</p>
+        <p>Datum / Visum Einkauf: …………………………………………</p>
+        <h3>8. Offene Punkte vor Unterschrift</h3>
+        <ol>
+          <li><strong>Datenstandort</strong> der Plattform schriftlich bestätigen (Schweiz/EU) – Anbieter.</li>
+          <li><strong>Vertrag zur Auftragsbearbeitung</strong> (Datenschutz) beilegen – Anbieter.</li>
+          <li><strong>Kontaktpersonen</strong> für die 24/7-Alarmierung benennen (mind. 2) – Kunde.</li>
+          <li>Optional: Anbindung der Lager-Scanner klären (aktuell nicht enthalten).</li>
+        </ol>
+                <p><em>Muster · fiktives Managed-SOC-Angebot. Anbieter, Kunde, Leistungszusagen und Beträge im Musterdokument sind frei erfunden.</em></p>
+        <p>Erstellt mit Helion, MADDY.SUPPORT.</p>
+      </div>
+    </div>
+  </section>
+  <section id="weiter">
+    <div class="wrap" style="text-align:center">
+      <div class="section-label">Helion 72</div>
+      <h2>Wenn Sie so ein Angebot für Ihre eigene Leistung wollen.</h2>
+      <p class="lead">Helion 72 kostet CHF 4’900 Festpreis, kein «ab». DE/AT: EUR 4.900 · Vorauszahlung. Zuzüglich Steuern, sofern anwendbar. Sie kaufen ein klar definiertes Ergebnis, keine Stunden. Ablauf, Leistungsumfang und unverbindliche Anfrage stehen auf der Helion-Seite.</p>
+      <p class="lead">Sie erhalten Ihr fertiges Angebot und die Verkaufstexte in 72 Stunden ab vereinbartem Start. Voraussetzung sind die unterschriebene Auftragsbestätigung, die vollständige Zahlung und alle benötigten Startangaben und Unterlagen. Liegt alles am Samstag oder Sonntag vollständig vor, beginnt die Frist am folgenden Montag um 08:00 Uhr (Europe/Zurich).</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/helion.html#intake">Unverbindlich anfragen</a>
+        <a class="btn" href="/helion.html">Zur Helion-Seite</a>
+      </div>
+    </div>
+  </section>
+</main>
+  <footer id="impressum">
+    <div class="wrap">
+      <span class="brand">Maddy.support · Helion</span>
+      Thun · Schweiz<br>
+      <a href="mailto:kontakt@maddy.support?subject=MADDY.SUPPORT%20%E2%80%93%20Helion">kontakt@maddy.support</a><br>
+      <span>Leistungen: <a href="/helion.html">Helion</a> · <a href="/helion-beispiel.html">Beispiel (fiktiv)</a> · <a href="/clash-akte.html">Clash-Akte</a> · <a href="/dossier.html">Dossier</a></span><br>
+      <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>
+      <div style="margin-top:10px">© 2026 Maddy.Support · Helion</div>
+    </div>
+  </footer>
+  <div class="sticky-cta" role="navigation" aria-label="Zu Helion">
+    <span>Muster · fiktives Managed-SOC-Angebot</span>
+    <a href="/helion.html#intake">Unverbindlich anfragen</a>
+  </div>
+
+  <script>
+    (function(){
+      var t=document.getElementById('navToggle');
+      var n=document.getElementById('navLinks');
+      if(!t||!n){return;}
+      t.addEventListener('click',function(){
+        var open=n.classList.toggle('is-open');
+        t.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    })();
+  </script>
+
+</body>
+</html>
