@@ -1,6 +1,6 @@
 # Maddy.support
 
-> Helion 72: Ihre Leistung steht. Ich mache daraus ein klares Festpreisangebot. Ihr fertiges Angebot plus Verkaufstexte in 72 Stunden ab vereinbartem Start. CHF 4’900 Festpreis · vollständig schriftlich.
+> Business Support Monatspakete ab CHF 1’190, Clash-Akte für CHF 790 Festpreis, Helion 72 (Ihr fertiges Angebot plus Verkaufstexte in 72 Stunden ab vereinbartem Start, CHF 4’900 Festpreis) und Themen-Dossiers. Persönlich aus Thun · vollständig schriftlich.
 
 Helion richtet sich an B2B-Dienstleister in IT, Cyber, SAP/ERP, Industrie-Engineering und spezialisierter Prozessberatung: 5–40 Personen im DACH-Raum, mit Liefererfahrung.
 
@@ -41,6 +41,11 @@ Helion richtet sich an B2B-Dienstleister in IT, Cyber, SAP/ERP, Industrie-Engine
 
 - [Clash-Akte (Deutsch)](https://maddy.support/clash-akte.html): Öffentliche Angaben von Kaufinteressenten vor dem ersten Gespräch prüfen: Widersprüche, Unklarheiten, offene Fragen. CHF 790. Nur öffentliche Quellen.
 - [Clash File (English)](https://maddy.support/en/clash-akte.html): Check a prospective buyer's public claims before the first meeting: contradictions, unclear points, open questions. CHF 790. Public sources only.
+
+## Themen-Dossier
+
+- [Themen-Dossier (Deutsch)](https://maddy.support/dossier.html): Quellenrecherche für Buch und Podcast mit Frist: 5–12 belastbare Quellen, Kernaussagen und markierte Lücken. CHF 190–390.
+- [Topic Dossier (English)](https://maddy.support/en/dossier.html): Source research for books and podcasts on a deadline: 5–12 reliable sources, key findings and marked gaps. CHF 190–390.
 
 ## Monatspakete Business und Community
 
